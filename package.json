@@ -1,6 +1,6 @@
 {
   "name": "casaku",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Casaku — lightweight TypeScript client for the Casaku QRIS payment gateway API + webhook verification.",
   "license": "MIT",
   "author": {
@@ -32,7 +32,9 @@
     }
   },
   "sideEffects": false,
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "engines": {
     "node": ">=18"
   },
@@ -43,7 +45,14 @@
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "bun run build"
   },
-  "keywords": ["casaku", "payment-gateway", "qris", "sdk", "webhook", "indonesia"],
+  "keywords": [
+    "casaku",
+    "payment-gateway",
+    "qris",
+    "sdk",
+    "webhook",
+    "indonesia"
+  ],
   "devDependencies": {
     "@types/bun": "latest",
     "@types/node": "latest",
