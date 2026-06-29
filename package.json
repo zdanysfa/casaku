@@ -3,7 +3,18 @@
   "version": "0.2.0",
   "description": "Casaku — lightweight TypeScript client for the Casaku QRIS payment gateway API + webhook verification.",
   "license": "MIT",
-  "author": "Zaidan Yusuf Akbar",
+  "author": {
+    "name": "Zaidan Yusuf Akbar",
+    "email": "zaidanyusufakbar0@gmail.com"
+  },
+  "homepage": "https://github.com/zdanysfa/casaku#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zdanysfa/casaku.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zdanysfa/casaku/issues"
+  },
   "type": "module",
   "main": "dist/index.cjs",
   "module": "dist/index.js",
@@ -20,6 +31,7 @@
       }
     }
   },
+  "sideEffects": false,
   "files": ["dist"],
   "engines": {
     "node": ">=18"
@@ -28,7 +40,8 @@
     "build": "tsup src/index.ts --format cjs,esm --dts --clean",
     "test": "bun test src",
     "test:e2e": "bun test e2e",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun run build"
   },
   "keywords": ["casaku", "payment-gateway", "qris", "sdk", "webhook", "indonesia"],
   "devDependencies": {
